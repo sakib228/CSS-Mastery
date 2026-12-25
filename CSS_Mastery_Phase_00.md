@@ -325,3 +325,243 @@ selector {
 
 ### Real-life Use Case
 Website-এর product card, profile card, blog card এবং dashboard card তৈরি করতে CSS ruleset ব্যবহার করা হয়।
+## 7. CSS Properties and Values
+
+### English Explanation
+- **Property**: Defines which aspect of an element you want to style (e.g., `color`, `font-size`, `text-align`).
+- **Value**: Defines the specific setting for that property (e.g., `green`, `20px`, `center`).
+
+### সহজ বাংলা Explanation
+**Property** হলো কোন বিষয়টি পরিবর্তন করতে চাই তা নির্ধারণ করে।  
+**Value** হলো সেই বিষয়টির কী মান হবে তা নির্ধারণ করে।
+
+যেমন:
+```css
+color: red;
+```
+এখানে:
+- `color` = Property
+- `red` = Value
+
+### Examples
+| Property | Value | Expected Result |
+| :--- | :--- | :--- |
+| `color` | `green` | Text `green` হবে |
+| `font-size` | `20px` | Text size `20px` হবে |
+| `text-align` | `center` | Text `center` হবে |
+
+### Common Mistakes
+❌ Incorrect:
+```css
+p {
+    color = red;
+}
+```
+
+✅ Correct:
+```css
+p {
+    color: red;
+}
+```
+CSS declaration-এ property ও value-এর মধ্যে `:` ব্যবহার করতে হয়, `=` নয়।
+
+---
+
+## 8. Inline CSS
+
+### English Explanation
+Inline CSS is written directly inside an HTML element using the `style` attribute.
+
+### Syntax
+```html
+<element style="property: value;">
+```
+
+### Example
+```html
+<h1 style="color: red; font-size: 40px;">
+    Hello CSS
+</h1>
+```
+
+### সহজ বাংলা Explanation
+HTML element-এর opening tag-এর মধ্যে `style` attribute ব্যবহার করে সরাসরি CSS লেখা হলে তাকে Inline CSS বলে।
+
+### Advantages
+- দ্রুত কোনো element style করা যায়
+- ছোট demonstration-এর জন্য সুবিধাজনক
+
+### Disadvantages
+- HTML code messy হয়ে যায়
+- Reuse করা কঠিন
+- বড় project maintain করা কঠিন
+- Style আলাদা করে manage করা যায় না
+
+### Real-life Use Case
+ছোট test বা HTML email-এর কিছু ক্ষেত্রে inline style ব্যবহার করা হয়।
+
+### Best Practice
+Professional website-এর ক্ষেত্রে সাধারণত External CSS ব্যবহার করা বেশি maintainable।
+
+---
+
+## 9. Internal CSS
+
+### English Explanation
+Internal CSS is written inside a `<style>` element within the HTML document's `<head>` section.
+
+### Syntax
+```html
+<head>
+    <style>
+        selector {
+            property: value;
+        }
+    </style>
+</head>
+```
+
+### Example
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Internal CSS</title>
+
+    <style>
+        h1 {
+            color: blue;
+        }
+
+        p {
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome</h1>
+    <p>This is Internal CSS.</p>
+
+</body>
+</html>
+```
+
+### সহজ বাংলা Explanation
+একটি HTML file-এর `<head>` section-এর মধ্যে `<style>` tag ব্যবহার করে CSS লিখলে তাকে Internal CSS বলে।
+
+### Advantages
+- একই HTML file-এর একাধিক element style করা যায়
+- ছোট webpage-এর জন্য সুবিধাজনক
+
+### Disadvantages
+- অন্য HTML page-এ সহজে reuse করা যায় না
+- HTML file বড় হয়ে যায়
+- Large project maintain করা কঠিন
+
+---
+
+## 10. External CSS
+
+### English Explanation
+External CSS is written in a separate `.css` file and linked to an HTML document. It is the recommended approach for most multi-page websites and larger projects.
+
+### Example Folder Structure
+```text
+my-website/
+│
+├── index.html
+└── style.css
+```
+
+### HTML
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>External CSS</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Welcome to CSS</h1>
+    <p>This is External CSS.</p>
+
+</body>
+</html>
+```
+
+### CSS
+```css
+h1 {
+    color: blue;
+    font-size: 40px;
+}
+
+p {
+    color: gray;
+    font-size: 18px;
+}
+```
+
+### সহজ বাংলা Explanation
+CSS আলাদা file-এ লিখে HTML-এর সঙ্গে connect করলে তাকে External CSS বলে। এতে HTML ও CSS আলাদা থাকে।
+
+### Advantages
+- Clean HTML
+- Reusable CSS
+- সহজ maintenance
+- Multiple pages-এ একই stylesheet ব্যবহার করা যায়
+- Professional development-এর জন্য উপযোগী
+
+### Real-life Use Case
+একটি website-এর ১০টি HTML page একই CSS file ব্যবহার করতে পারে। একবার CSS update করলে stylesheet ব্যবহার করা সব page-এ সেই পরিবর্তন প্রযোজ্য হতে পারে।
+
+---
+
+## 11. How to Link CSS with HTML
+
+### English Explanation
+The HTML `<link>` element connects an external stylesheet to an HTML document.
+
+### Syntax
+```html
+<link rel="stylesheet" href="style.css">
+```
+
+### Important Attributes
+
+| Attribute | Purpose |
+| :--- | :--- |
+| `rel` | Linked resource-এর relationship নির্ধারণ করে |
+| `href` | CSS file-এর path নির্ধারণ করে |
+
+### Example
+```html
+<head>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+```
+
+### Folder Structure
+```text
+project/
+│
+├── index.html
+│
+└── css/
+    └── style.css
+```
+
+### Path Explanation
+```html
+<link rel="stylesheet" href="./css/style.css">
+```
+- `./` = Current directory
+- `css/` = CSS folder
+- `style.css` = Stylesheet file
