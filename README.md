@@ -1,199 +1,210 @@
 <div align="center">
 
 # 🎨 CSS Mastery
+**From Fundamentals to Modern UI Development**
 
-### *From Zero to Production UI — Bilingual Reference, Architecture & Practice Hub*
+<br/>
 
 <p>
-  <a href="#-folder-structure">Folder Structure</a> •
-  <a href="#-learning-tracks--phases">Roadmap</a> •
-  <a href="#-quick-start">Quick Start</a> •
-  <a href="#-architecture--workflow">Workflow</a> •
-  <a href="#-faq--standards">Standards</a>
+  <img src="https://img.shields.io/badge/CSS3-Mastery-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3 Mastery">
+  <img src="https://img.shields.io/badge/21-Learning%20Phases-6C63FF?style=for-the-badge" alt="21 Learning Phases">
+  <img src="https://img.shields.io/badge/Level-Beginner%20to%20Advanced-00A98F?style=for-the-badge" alt="Beginner to Advanced">
+  <img src="https://img.shields.io/badge/Focus-UI%20%7C%20Layout%20%7C%20Responsive-FF6B6B?style=for-the-badge" alt="Focus">
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/Language-EN%20%7C%20%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-0F172A?style=for-the-badge" alt="Bilingual" />
-  <img src="https://img.shields.io/badge/Phase-00%2F21%20Active-16A34A?style=for-the-badge" alt="Progress" />
-  <img src="https://img.shields.io/badge/License-MIT-6366F1?style=for-the-badge" alt="License" />
+  <em>A structured CSS learning journey — Learn, Practice, Build, and Master.</em>
 </p>
 
-> **Bilingual Mastery Format:** Every phase pairs concise **English** definitions with **সহজ বাংলা** intuition, runnable snippets, pitfall diffs (`❌` vs `✅`), interview prompts, and hands-on drills.
+<p>
+  <a href="#-about-this-repository">About</a> •
+  <a href="#-learning-roadmap">Roadmap</a> •
+  <a href="#-phase-navigation">Phases</a> •
+  <a href="#-repository-structure">Structure</a> •
+  <a href="#-projects">Projects</a> •
+  <a href="#-progress-tracker">Progress</a>
+</p>
 
 </div>
 
 ---
 
-## ✨ What Makes This Repo Different
+## 💎 About This Repository
 
-| Pillar | What You Get |
-| :--- | :--- |
-| **Dual-Language Clarity** | Technical precision in English + mental models in সহজ বাংলা |
-| **Phase-Isolated Labs** | Dedicated folders (`00`–`21`) so notes and demos never collide |
-| **Rendering-First Mindset** | Connects selectors and rules back to DOM, CSSOM, layout, and paint |
-| **Interview & Ship Ready** | Curated Q&A, refactoring checkpoints, and component blueprints |
+Welcome to my **CSS Mastery Journey**. This repository is a structured collection of CSS learning notes, code examples, practical exercises, UI components, end-to-end projects, and problem-solving challenges.
 
----
+The goal is to move beyond surface-level styling and build a deep, practical mental model of how CSS works — from selectors and the cascade to modern layouts, responsive systems, motion, accessibility, and production UI engineering.
 
-## 🧭 Architecture & Workflow
-
-```mermaid
-flowchart LR
-    A[00-CSS-Introduction] --> B[01–07 Foundations & Box Model]
-    B --> C[08–12 Layout, Flexbox, Grid & RWD]
-    C --> D[13–17 Motion, Modern CSS & Perf]
-    D --> E[18–21 UI Kits, Projects & Interviews]
-```
-
-```text
-Understand Concept ──▶ Inspect Syntax ──▶ Build Mini Demo ──▶ Break & Fix (Mistakes) ──▶ Refactor
-```
+### 🎯 Learning Objectives
+- Build a strong foundation in CSS syntax and core fundamentals.
+- Master selectors, cascade, specificity, and inheritance.
+- Understand the CSS Box Model, stacking contexts, and layout mechanics.
+- Create layouts using Flexbox and CSS Grid.
+- Develop mobile-first, accessible, and responsive interfaces.
+- Explore modern CSS capabilities and scalable architecture.
+- Build smooth UI states using transitions, transforms, and animations.
+- Recreate real-world UI components and ship complete projects.
 
 ---
 
-## 📂 Folder Structure
-
-<details open>
-<summary><strong>Expand / Collapse Repository Tree</strong></summary>
-
-```text
-CSS-Mastery/
-├── README.md                                  # Hub, roadmap & visual index
-├── assets/                                    # Diagrams, screenshots & media assets
-│
-├── 00-CSS-Introduction/
-│   └── README.md                              # Phase 00: CSS Introduction (Active)
-│
-├── 01-CSS-Fundamentals/
-│   └── README.md                              # Phase 01: Introduction & Fundamentals
-├── 02-Syntax-and-Selectors/
-│   └── README.md                              # Phase 02: Syntax & Selectors
-├── 03-Cascade-Specificity-Inheritance/
-│   └── README.md                              # Phase 03: Cascade, Specificity & Inheritance
-├── 04-Colors-Units-and-Values/
-│   └── README.md                              # Phase 04: Colors, Units & Values
-├── 05-Box-Model/
-│   └── README.md                              # Phase 05: CSS Box Model
-├── 06-Typography-and-Text/
-│   └── README.md                              # Phase 06: Typography & Text
-├── 07-Backgrounds-Borders-Effects/
-│   └── README.md                              # Phase 07: Backgrounds, Borders & Effects
-│
-├── 08-Display-and-Layout/
-│   └── README.md                              # Phase 08: Display & Layout Fundamentals
-├── 09-Positioning-and-Z-Index/
-│   └── README.md                              # Phase 09: Positioning & Z-Index
-├── 10-Flexbox/
-│   └── README.md                              # Phase 10: CSS Flexbox
-├── 11-Grid/
-│   └── README.md                              # Phase 11: CSS Grid
-├── 12-Responsive-Web-Design/
-│   └── README.md                              # Phase 12: Responsive Web Design
-│
-├── 13-Pseudo-Classes-and-Elements/
-│   └── README.md                              # Phase 13: Pseudo-Classes & Elements
-├── 14-Transitions-Transforms-Animations/
-│   └── README.md                              # Phase 14: Transitions, Transforms & Animations
-├── 15-Modern-CSS-Features/
-│   └── README.md                              # Phase 15: Modern Features & Advanced Concepts
-├── 16-Architecture-and-Best-Practices/
-│   └── README.md                              # Phase 16: Architecture & Best Practices
-├── 17-Accessibility-and-Performance/
-│   └── README.md                              # Phase 17: Accessibility & Performance
-│
-├── 18-UI-Components/
-│   └── README.md                              # Phase 18: Real-World UI Components
-├── 19-CSS-Projects/
-│   └── README.md                              # Phase 19: Practical CSS Projects
-├── 20-Interview-Questions/
-│   └── README.md                              # Phase 20: Interview Questions
-└── 21-Problem-Solving/
-    └── README.md                              # Phase 21: CSS Problem Solving
-```
-
-</details>
-
----
-
-## 🗺️ Learning Tracks & Phases
-
-| Phase | Module | Track | Level | State |
-| :---: | :--- | :--- | :--- | :---: |
-| `00` | [CSS Introduction](./00-CSS-Introduction/README.md) | Core | Beginner | 🟢 Ready |
-| `01` | CSS Introduction & Fundamentals | Core | Beginner | ⚪ Planned |
-| `02` | CSS Syntax and Selectors | Core | Beginner | ⚪ Planned |
-| `03` | Cascade, Specificity and Inheritance | Core | Beginner / Int. | ⚪ Planned |
-| `04` | Colors, Units and Values | Core | Beginner | ⚪ Planned |
-| `05` | Box Model | Core | Beginner | ⚪ Planned |
-| `06` | Typography and Text | Core | Beginner | ⚪ Planned |
-| `07` | Backgrounds, Borders and Effects | Core | Beginner / Int. | ⚪ Planned |
-| `08` | Display and Layout Fundamentals | Layout | Intermediate | ⚪ Planned |
-| `09` | Positioning and Z-Index | Layout | Intermediate | ⚪ Planned |
-| `10` | Flexbox | Layout | Intermediate | ⚪ Planned |
-| `11` | Grid | Layout | Intermediate | ⚪ Planned |
-| `12` | Responsive Web Design | Layout | Intermediate | ⚪ Planned |
-| `13` | Pseudo-Classes and Elements | Polish & Motion | Intermediate | ⚪ Planned |
-| `14` | Transitions, Transforms and Animations | Polish & Motion | Int. / Advanced | ⚪ Planned |
-| `15` | Modern Features and Advanced Concepts | Systems | Advanced | ⚪ Planned |
-| `16` | Architecture and Best Practices | Systems | Advanced | ⚪ Planned |
-| `17` | Accessibility and Performance | Systems | Advanced | ⚪ Planned |
-| `18` | Real-World UI Components | Shipping | Professional | ⚪ Planned |
-| `19` | CSS Projects | Shipping | Practical | ⚪ Planned |
-| `20` | Interview Questions | Career | Prep | ⚪ Planned |
-| `21` | Problem Solving | Career | Drills | ⚪ Planned |
-
----
-
-## ⚡ Quick Start
-
-```bash
-# 1. Clone the repository
-git clone [https://github.com/YOUR-USERNAME/CSS-Mastery.git](https://github.com/YOUR-USERNAME/CSS-Mastery.git)
-
-# 2. Enter the workspace
-cd CSS-Mastery
-
-# 3. Open Phase 00 notes & start practicing
-code 00-CSS-Introduction/README.md
-```
-
----
-
-## 🛡️ FAQ & Standards
-
-<details>
-<summary><strong>How should I link stylesheets inside a phase demo?</strong></summary>
-
-Prefer external CSS with explicit relative paths and intentional cascade order:
-
-```html
-<link rel="stylesheet" href="./css/reset.css" />
-<link rel="stylesheet" href="./css/style.css" />
-<link rel="stylesheet" href="./css/responsive.css" />
-```
-
-</details>
-
-<details>
-<summary><strong>How are section comments structured inside <code>.css</code> files?</strong></summary>
-
-Group rules into predictable bands—Reset/Base, Tokens/Global, Typography, Layout, Components, Utilities, and Media Queries—so large stylesheets stay scannable.
-
-</details>
-
-<details>
-<summary><strong>How do I add diagrams or screenshots to a phase?</strong></summary>
-
-Drop assets in `assets/` (or a phase-local `assets/` folder) and reference them with relative Markdown paths so GitHub Pages and local previews both resolve cleanly.
-
-</details>
-
----
+## 🧭 Learning Roadmap
 
 <div align="center">
 
-**CSS Mastery** — *Learn the rules. Respect the cascade. Ship clean interfaces.*
+| Stage | Learning Focus | Level |
+| :--- | :--- | :--- |
+| **00–04** | CSS Fundamentals, Selectors, Cascade, Colors & Units | Beginner |
+| **05–09** | Box Model, Typography, Effects, Layout & Positioning | Beginner → Intermediate |
+| **10–13** | Flexbox, Grid, Responsive Design & Pseudo-Selectors | Intermediate |
+| **14–17** | Animation, Modern CSS, Architecture & Optimization | Advanced |
+| **18–21** | UI Components, Projects, Interview & Problem Solving | Professional |
 
 </div>
+
+---
+
+## 📚 Phase Navigation
+
+<details open>
+<summary><b>🟢 Phase 00–04 | CSS Fundamentals</b></summary>
+<br/>
+
+| Phase | Topic | Link |
+| :---: | :--- | :---: |
+| `00` | CSS Introduction | [Open Notes](./CSS_Mastery_Phase_00.md) |
+| `01` | CSS Introduction & Fundamentals | [Explore](./01-CSS-Introduction/) |
+| `02` | CSS Syntax and Selectors | [Explore](./02-CSS-Syntax-and-Selectors/) |
+| `03` | Cascade, Specificity and Inheritance | [Explore](./03-CSS-Cascade-Specificity-and-Inheritance/) |
+| `04` | Colors, Units and Values | [Explore](./04-CSS-Colors-Units-and-Values/) |
+
+> **Core Skills:** CSS syntax, styling rules, selectors, inheritance, colors, units, and values.
+
+</details>
+
+<details>
+<summary><b>🔵 Phase 05–09 | Styling & Layout Foundations</b></summary>
+<br/>
+
+| Phase | Topic | Link |
+| :---: | :--- | :---: |
+| `05` | CSS Box Model | [Explore](./05-CSS-Box-Model/) |
+| `06` | Typography and Text | [Explore](./06-CSS-Typography-and-Text/) |
+| `07` | Backgrounds, Borders and Effects | [Explore](./07-CSS-Backgrounds-Borders-and-Effects/) |
+| `08` | Display and Layout Fundamentals | [Explore](./08-CSS-Display-and-Layout-Fundamentals/) |
+| `09` | Positioning and Z-Index | [Explore](./09-CSS-Positioning-and-Z-Index/) |
+
+> **Core Skills:** Spacing, sizing, typography, backgrounds, display behavior, positioning, and stacking.
+
+</details>
+
+<details>
+<summary><b>🟣 Phase 10–13 | Modern Layout & Responsive Design</b></summary>
+<br/>
+
+| Phase | Topic | Link |
+| :---: | :--- | :---: |
+| `10` | CSS Flexbox | [Explore](./10-CSS-Flexbox/) |
+| `11` | CSS Grid | [Explore](./11-CSS-Grid/) |
+| `12` | Responsive Web Design | [Explore](./12-CSS-Responsive-Web-Design/) |
+| `13` | Pseudo-Classes and Elements | [Explore](./13-CSS-Pseudo-Classes-and-Elements/) |
+
+> **Core Skills:** Flexible layouts, grid systems, responsive interfaces, interactive states, and pseudo-elements.
+
+</details>
+
+<details>
+<summary><b>🟠 Phase 14–17 | Advanced CSS & Professional Practices</b></summary>
+<br/>
+
+| Phase | Topic | Link |
+| :---: | :--- | :---: |
+| `14` | Transitions, Transforms and Animations | [Explore](./14-CSS-Transitions-Transforms-and-Animations/) |
+| `15` | Modern Features and Advanced Concepts | [Explore](./15-CSS-Modern-Features-and-Advanced-Concepts/) |
+| `16` | CSS Architecture and Best Practices | [Explore](./16-CSS-Architecture-and-Best-Practices/) |
+| `17` | Accessibility and Performance | [Explore](./17-CSS-Accessibility-and-Performance/) |
+
+> **Core Skills:** Animation, modern CSS capabilities, scalable architecture, clean code, accessibility, and performance.
+
+</details>
+
+<details>
+<summary><b>🔴 Phase 18–21 | Practical Development & Career Preparation</b></summary>
+<br/>
+
+| Phase | Topic | Link |
+| :---: | :--- | :---: |
+| `18` | Real-World UI Components | [Explore](./18-CSS-Real-World-UI-Components/) |
+| `19` | CSS Projects | [Explore](./19-CSS-Projects/) |
+| `20` | CSS Interview Questions | [Explore](./20-CSS-Interview-Questions/) |
+| `21` | CSS Problem Solving | [Explore](./21-CSS-Problem-Solving/) |
+
+> **Core Skills:** Real-world interface development, practical implementation, interview preparation, and independent problem solving.
+
+</details>
+
+---
+
+## 🗂️ Repository Structure
+
+```text
+CSS-Mastery/
+├── README.md
+├── CSS_Mastery_Phase_00.md
+├── 01-CSS-Introduction/
+├── 02-CSS-Syntax-and-Selectors/
+├── 03-CSS-Cascade-Specificity-and-Inheritance/
+├── 04-CSS-Colors-Units-and-Values/
+├── 05-CSS-Box-Model/
+├── 06-CSS-Typography-and-Text/
+├── 07-CSS-Backgrounds-Borders-and-Effects/
+├── 08-CSS-Display-and-Layout-Fundamentals/
+├── 09-CSS-Positioning-and-Z-Index/
+├── 10-CSS-Flexbox/
+├── 11-CSS-Grid/
+├── 12-CSS-Responsive-Web-Design/
+├── 13-CSS-Pseudo-Classes-and-Elements/
+├── 14-CSS-Transitions-Transforms-and-Animations/
+├── 15-CSS-Modern-Features-and-Advanced-Concepts/
+├── 16-CSS-Architecture-and-Best-Practices/
+├── 17-CSS-Accessibility-and-Performance/
+├── 18-CSS-Real-World-UI-Components/
+├── 19-CSS-Projects/
+├── 20-CSS-Interview-Questions/
+└── 21-CSS-Problem-Solving/
+```
+
+---
+
+## 🧠 Learning Methodology
+
+```text
+┌─────────────────────────┐
+│  UNDERSTAND THE CONCEPT │
+└────────────┬────────────┘
+             ▼
+┌─────────────────────────┐
+│     LEARN THE SYNTAX    │
+└────────────┬────────────┘
+             ▼
+┌─────────────────────────┐
+│   STUDY CODE EXAMPLES   │
+└────────────┬────────────┘
+             ▼
+┌─────────────────────────┐
+│  UNDERSTAND THE OUTPUT  │
+└────────────┬────────────┘
+             ▼
+┌─────────────────────────┐
+│ SOLVE PRACTICE PROBLEMS │
+└────────────┬────────────┘
+             ▼
+┌─────────────────────────┐
+│   BUILD UI COMPONENTS   │
+└────────────┬────────────┘
+             ▼
+┌─────────────────────────┐
+│   CREATE REAL PROJECTS  │
+└────────────┬────────────┘
+             ▼
+┌─────────────────────────┐
+│    REVIEW & REFACTOR
