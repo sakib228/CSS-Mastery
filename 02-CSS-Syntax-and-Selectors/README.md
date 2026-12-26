@@ -1,4 +1,4 @@
-<div align ="center"> <h2># 🎨 Phase 02 — CSS Introduction & Fundamentals</h2>
+<div align ="center"> <h1># 🎨 Phase 02 — CSS Introduction & Fundamentals</h1>
 **Building a Strong Foundation in CSS Before Styling Real Interfaces**
 
 <br/><br>
