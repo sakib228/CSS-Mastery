@@ -1,7 +1,7 @@
-<div align ="center"># 🎨 Phase 02 — CSS Introduction & Fundamentals
+<div align ="center"> <h2># 🎨 Phase 02 — CSS Introduction & Fundamentals</h2><br>
 **Building a Strong Foundation in CSS Before Styling Real Interfaces**
 
-<br/>
+<br/><br>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Phase-02-6C63FF?style=for-the-badge" alt="Phase 02">
