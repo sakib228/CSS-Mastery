@@ -1,15 +1,15 @@
-# 🎨 Phase 02 — CSS Introduction & Fundamentals
+<P align ="center"># 🎨 Phase 02 — CSS Introduction & Fundamentals
 **Building a Strong Foundation in CSS Before Styling Real Interfaces**
 
 <br/>
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Phase-02-6C63FF?style=for-the-badge" alt="Phase 02">
   <img src="https://img.shields.io/badge/Topics-14%20Lessons-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="14 Lessons">
   <img src="https://img.shields.io/badge/Level-Beginner-00A98F?style=for-the-badge" alt="Beginner">
   <img src="https://img.shields.io/badge/Language-English%20%2B%20বাংলা-FF6B6B?style=for-the-badge" alt="English and Bangla">
 </p>
-
+</P>
 
 A structured, beginner-to-intermediate reference repository covering CSS syntax, selectors, combinators, attribute matching, native CSS nesting, and hands-on practice exercises—with concise Bengali explanations, common mistakes, and interview questions.
 
