@@ -2,6 +2,7 @@
 **Building a Strong Foundation in CSS Before Styling Real Interfaces**
 
 <br/>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Phase-02-6C63FF?style=for-the-badge" alt="Phase 02">
   <img src="https://img.shields.io/badge/Topics-14%20Lessons-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="14 Lessons">
