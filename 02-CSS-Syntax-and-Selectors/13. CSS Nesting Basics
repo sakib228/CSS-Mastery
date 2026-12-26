@@ -1,0 +1,285 @@
+# 13. CSS Nesting Basics
+
+## 📚 Table of Contents
+- [What is CSS Nesting?](#what-is-css-nesting)
+- [সহজ বাংলা Explanation](#সহজ-বাংলা-explanation)
+- [Why CSS Nesting?](#why-css-nesting)
+- [Basic Syntax](#basic-syntax)
+- [Nested Class Example](#nested-class-example)
+- [Using the Ampersand](#using-the-ampersand)
+- [Nesting Pseudo-Classes](#nesting-pseudo-classes)
+- [Nesting Media Queries](#nesting-media-queries)
+- [Nesting and Traditional CSS](#nesting-and-traditional-css)
+- [Best Practices](#best-practices)
+- [Common Mistakes](#common-mistakes)
+- [Interview Questions](#interview-questions)
+- [Practice Problems](#practice-problems)
+- [Summary](#summary)
+
+---
+
+## What is CSS Nesting?
+
+CSS Nesting allows CSS rules to be written inside other CSS rules.  
+It helps organize styles that belong to the same component or parent selector.
+
+Modern CSS supports native nesting in current browsers. For older browser support, check compatibility or use a CSS preprocessor such as Sass.
+
+### সহজ বাংলা Explanation
+**CSS Nesting**-এ parent selector-এর ভিতরে child selector-এর style লেখা যায়।  
+এতে একই component-এর related CSS এক জায়গায় রাখা সহজ হয়।
+
+---
+
+## Why CSS Nesting?
+- Improves code organization
+- Reduces repeated parent selectors
+- Groups related styles together
+- Makes component styling easier to read
+
+---
+
+## Basic Syntax
+
+```css
+.card {
+    padding: 20px;
+
+    h2 {
+        color: blue;
+    }
+
+    p {
+        color: gray;
+    }
+}
+```
+
+The nested rules target `h2` and `p` descendants of `.card`.
+
+### Equivalent Traditional CSS
+```css
+.card {
+    padding: 20px;
+}
+
+.card h2 {
+    color: blue;
+}
+
+.card p {
+    color: gray;
+}
+```
+
+---
+
+## Nested Class Example
+
+```css
+.navbar {
+    background-color: black;
+
+    .nav-link {
+        color: white;
+        text-decoration: none;
+    }
+}
+```
+
+### Equivalent
+```css
+.navbar {
+    background-color: black;
+}
+
+.navbar .nav-link {
+    color: white;
+    text-decoration: none;
+}
+```
+
+---
+
+## Using the Ampersand
+
+The `&` represents the parent selector.
+
+```css
+.button {
+    background-color: blue;
+    color: white;
+
+    &:hover {
+        background-color: darkblue;
+    }
+}
+```
+
+### Equivalent
+```css
+.button {
+    background-color: blue;
+    color: white;
+}
+
+.button:hover {
+    background-color: darkblue;
+}
+```
+
+### Modifier Class
+```css
+.card {
+    padding: 20px;
+
+    &.featured {
+        border: 2px solid gold;
+    }
+}
+```
+
+### Equivalent
+```css
+.card.featured {
+    border: 2px solid gold;
+}
+```
+
+Here `.card.featured` means both classes belong to the same element.
+
+---
+
+## Nesting Pseudo-Classes
+
+```css
+.link {
+    color: blue;
+
+    &:hover {
+        color: red;
+    }
+
+    &:focus {
+        outline: 2px solid orange;
+    }
+}
+```
+
+---
+
+## Nesting Media Queries
+
+```css
+.card {
+    padding: 20px;
+
+    @media (max-width: 600px) {
+        padding: 10px;
+    }
+}
+```
+
+This applies smaller padding when the viewport width is `600px` or less.
+
+---
+
+## Nesting and Traditional CSS
+
+| Aspect | Traditional CSS | Nested CSS |
+| :--- | :--- | :--- |
+| **Structure** | Separate rules | Related rules grouped together |
+| **Selectors** | Repeats parent selector | Parent selector can be reused |
+| **Support & Readability** | Familiar and widely supported | Modern organization style; often easier to debug in small cases, but can become difficult if deeply nested |
+
+---
+
+## Best Practices
+- Keep nesting shallow.
+- Use nesting for related component styles.
+- Avoid very long nested structures.
+- Do not nest every selector automatically.
+- Keep class names readable.
+- Check browser compatibility when targeting older browsers.
+
+---
+
+## Common Mistakes
+
+### 1. Nesting Too Deep
+❌ **Avoid:**
+```css
+.page {
+    .section {
+        .card {
+            .content {
+                p {
+                    color: red;
+                }
+            }
+        }
+    }
+}
+```
+This becomes difficult to maintain. Prefer a simpler selector or reusable class.
+
+### 2. Forgetting the Ampersand for Same-Element Modifiers
+❌ **Targets a `.featured` descendant:**
+```css
+.card {
+    .featured {
+        border: 2px solid gold;
+    }
+}
+```
+
+✅ **For an element that has both classes:**
+```css
+.card {
+    &.featured {
+        border: 2px solid gold;
+    }
+}
+```
+
+---
+
+## Interview Questions
+
+1. What is CSS Nesting?
+2. Why is CSS Nesting useful?
+3. What does `&` represent?
+4. What is the difference between `.card .featured` and `.card&.featured` in a nesting context?
+5. What are the risks of deeply nested CSS?
+6. Is native CSS Nesting supported in all old browsers?
+
+---
+
+## Practice Problems
+
+1. Nest a paragraph style inside `.card`.
+2. Nest a link style inside `.navbar`.
+3. Add a hover style to `.button` using `&`.
+4. Add a `.featured` modifier to `.card`.
+5. Write a media query inside `.container`.
+6. Convert a nested CSS example into traditional CSS.
+
+---
+
+## Summary
+
+CSS Nesting groups related styles inside a parent rule.
+
+```css
+.card {
+    h2 {
+        color: blue;
+    }
+
+    &:hover {
+        transform: translateY(-5px);
+    }
+}
+```
+
+Use nesting to improve organization, not to make selectors unnecessarily complex.
