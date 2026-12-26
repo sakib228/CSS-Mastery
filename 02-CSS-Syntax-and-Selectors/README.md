@@ -1,4 +1,4 @@
-<P align ="center"># 🎨 Phase 02 — CSS Introduction & Fundamentals
+<div align ="center"># 🎨 Phase 02 — CSS Introduction & Fundamentals
 **Building a Strong Foundation in CSS Before Styling Real Interfaces**
 
 <br/>
@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Level-Beginner-00A98F?style=for-the-badge" alt="Beginner">
   <img src="https://img.shields.io/badge/Language-English%20%2B%20বাংলা-FF6B6B?style=for-the-badge" alt="English and Bangla">
 </p>
-</P>
+</div>
 
 A structured, beginner-to-intermediate reference repository covering CSS syntax, selectors, combinators, attribute matching, native CSS nesting, and hands-on practice exercises—with concise Bengali explanations, common mistakes, and interview questions.
 
