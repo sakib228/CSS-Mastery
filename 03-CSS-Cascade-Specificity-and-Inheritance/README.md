@@ -28,24 +28,24 @@
 
 ---
 
-## 📚 Table of Contents
+## Table of Contents <a id="table-of-contents"></a>
 
 | No. | Topic | Note |
 | :---: | :--- | :---: |
-| `01` | **What is Cascade?** | [Open Note](./01-What-is-Cascade.md) |
-| `02` | **CSS Specificity** | [Open Note](./02-CSS-Specificity.md) |
-| `03` | **Specificity Calculation** | [Open Note](./03-Specificity-Calculation.md) |
-| `04` | **CSS Inheritance** | [Open Note](./04-CSS-Inheritance.md) |
-| `05` | **Inherited vs Non-Inherited Properties** | [Open Note](./05-Inherited-vs-Non-Inherited-Properties.md) |
-| `06` | **CSS Source Order** | [Open Note](./06-CSS-Source-Order.md) |
-| `07` | **CSS !important** | [Open Note](./07-CSS-Important.md) |
-| `08` | **CSS Cascade Layers** | [Open Note](./08-CSS-Cascade-Layers.md) |
-| `09` | **CSS Style Conflicts** | [Open Note](./09-CSS-Style-Conflicts.md) |
-| `10` | **Cascade and Specificity Practice** | [Open Note](./10-Cascade-and-Specificity-Practice.md) |
+| `01` | **What is Cascade?** | [Open Note](01-What-is-Cascade.md) |
+| `02` | **CSS Specificity** | [Open Note](02-CSS-Specificity.md) |
+| `03` | **Specificity Calculation** | [Open Note](03-Specificity-Calculation.md) |
+| `04` | **CSS Inheritance** | [Open Note](04-CSS-Inheritance.md) |
+| `05` | **Inherited vs Non-Inherited Properties** | [Open Note](05-Inherited-vs-Non-Inherited-Properties.md) |
+| `06` | **CSS Source Order** | [Open Note](06-CSS-Source-Order.md) |
+| `07` | **CSS !important** | [Open Note](07-CSS-Important.md) |
+| `08` | **CSS Cascade Layers** | [Open Note](08-CSS-Cascade-Layers.md) |
+| `09` | **CSS Style Conflicts** | [Open Note](09-CSS-Style-Conflicts.md) |
+| `10` | **Cascade and Specificity Practice** | [Open Note](10-Cascade-and-Specificity-Practice.md) |
 
 ---
 
-## 🎯 Learning Objectives
+## Learning Objectives <a id="learning-objectives"></a>
 
 After completing this phase, you should be able to:
 - Explain how the CSS Cascade works.
@@ -61,7 +61,7 @@ After completing this phase, you should be able to:
 
 ---
 
-## 🧠 Learning Flow
+## Learning Flow <a id="learning-flow"></a>
 
 ```text
 CSS Rules and Selectors
@@ -99,7 +99,7 @@ Inherited vs Non-Inherited
 
 ---
 
-## 🗂️ Folder Structure
+## Folder Structure <a id="folder-structure"></a>
 
 ```text
 02-CSS-Cascade-Specificity-and-Inheritance/
@@ -116,7 +116,7 @@ Inherited vs Non-Inherited
 └── 10-Cascade-and-Specificity-Practice.md
 ```
 
-### 📝 Note Structure
+### Note Structure
 Each topic includes:
 - English Explanation
 - সহজ বাংলা Explanation
@@ -130,7 +130,7 @@ Each topic includes:
 
 ---
 
-## 📊 Progress Tracker
+## Progress Tracker <a id="progress-tracker"></a>
 
 > Legend: `⬜` Not Started · `🟡` In Progress · `✅` Completed
 
