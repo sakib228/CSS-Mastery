@@ -16,11 +16,11 @@
 </p>
 
 <p>
-  <a href="#-table-of-contents">Contents</a> •
-  <a href="#-learning-objectives">Objectives</a> •
-  <a href="#-learning-flow">Flow</a> •
-  <a href="#-folder-structure">Structure</a> •
-  <a href="#-progress-tracker">Progress</a> •
+  <a href="#table-of-contents">Contents</a> •
+  <a href="#learning-objectives">Objectives</a> •
+  <a href="#learning-flow">Flow</a> •
+  <a href="#folder-structure">Structure</a> •
+  <a href="#progress-tracker">Progress</a> •
   <a href="../README.md">← Main Repo</a>
 </p>
 
