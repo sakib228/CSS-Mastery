@@ -45,20 +45,20 @@ This phase introduces the core concepts of **CSS (Cascading Style Sheets)** from
 
 | # | Topic | Focus | File Link |
 | :---: | :--- | :--- | :---: |
-| `01` | **What is CSS?** | Definition, full form, and core capabilities | [Open Notes](./01-What-is-CSS.md) |
-| `02` | **Why CSS is Important** | Benefits, reusability, UX, and separation of concerns | [Open Notes](./02-Why-CSS-is-Important.md) |
-| `03` | **How CSS Works** | Workflow, selector matching, and cascade basics | [Open Notes](./03-How-CSS-Works.md) |
-| `04` | **CSS and HTML Relationship** | Structure vs. presentation and working together | [Open Notes](./04-CSS-and-HTML-Relationship.md) |
-| `05` | **CSS Syntax** | `selector { property: value; }` structure | [Open Notes](./05-CSS-Syntax.md) |
-| `06` | **CSS Ruleset** | Selectors, declaration blocks, and multiple rulesets | [Open Notes](./06-CSS-Ruleset.md) |
-| `07` | **CSS Properties and Values** | Common properties, absolute & relative units | [Open Notes](./07-CSS-Properties-and-Values.md) |
-| `08` | **Inline CSS** | Styling with the `style` attribute & trade-offs | [Open Notes](./08-Inline-CSS.md) |
-| `09` | **Internal CSS** | Using `<style>` inside the HTML `<head>` | [Open Notes](./09-Internal-CSS.md) |
-| `10` | **External CSS** | Separate `.css` files for scalable projects | [Open Notes](./10-External-CSS.md) |
-| `11` | **How to Link CSS with HTML** | `<link>` element and relative paths (`../`) | [Open Notes](./11-How-to-Link-CSS-with-HTML.md) |
-| `12` | **CSS Comments** | `/* ... */` syntax and section organization | [Open Notes](./12-CSS-Comments.md) |
-| `13` | **CSS File Structure** | Folder layout, sections, and naming conventions | [Open Notes](./13-CSS-File-Structure.md) |
-| `14` | **Browser Rendering Basics** | DOM, CSSOM, Render Tree, Layout, Paint, Compositing | [Open Notes](./14-Browser-Rendering-Basics.md) |
+| `01` | **What is CSS?** | Definition, full form, and core capabilities | [Open Notes](./01.%20What%20is%20CSS.md) |
+| `02` | **Why CSS is Important** | Benefits, reusability, UX, and separation of concerns | [Open Notes](./02.%20Why%20CSS%20is%20Important.md) |
+| `03` | **How CSS Works** | Workflow, selector matching, and cascade basics | [Open Notes](./03.%20How%20CSS%20Works.md) |
+| `04` | **CSS and HTML Relationship** | Structure vs. presentation and working together | [Open Notes](./04.%20CSS%20and%20HTML%20Relationship.md) |
+| `05` | **CSS Syntax** | `selector { property: value; }` structure | [Open Notes](./05.%20CSS%20Syntax.md) |
+| `06` | **CSS Ruleset** | Selectors, declaration blocks, and multiple rulesets | [Open Notes](./06.%20CSS%20Ruleset.md) |
+| `07` | **CSS Properties and Values** | Common properties, absolute & relative units | [Open Notes](./07.%20CSS%20Properties%20and%20Values.md) |
+| `08` | **Inline CSS** | Styling with the `style` attribute & trade-offs | [Open Notes](./08.%20Inline%20CSS.md) |
+| `09` | **Internal CSS** | Using `<style>` inside the HTML `<head>` | [Open Notes](./09.%20Internal%20CSS.md) |
+| `10` | **External CSS** | Separate `.css` files for scalable projects | [Open Notes](./10.%20External%20CSS.md) |
+| `11` | **How to Link CSS with HTML** | `<link>` element and relative paths (`../`) | [Open Notes](./11.%20How%20to%20Link%20CSS%20with%20HTML.md) |
+| `12` | **CSS Comments** | `/* ... */` syntax and section organization | [Open Notes](./12.%20CSS%20Comments.md) |
+| `13` | **CSS File Structure** | Folder layout, sections, and naming conventions | [Open Notes](./13.%20CSS%20File%20Structure.md) |
+| `14` | **Browser Rendering Basics** | DOM, CSSOM, Render Tree, Layout, Paint, Compositing | [Open Notes](./14.%20Browser%20Rendering%20Basics.md) |
 
 ---
 
