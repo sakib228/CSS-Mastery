@@ -62,7 +62,7 @@ css-selectors/
 | 10 | General Sibling Selector | All following siblings (`A ~ B`) | [10. General Sibling Selector.md](./10.%20General%20Sibling%20Selector.md) |
 | 11 | Attribute Selectors | `=`, `^=`, `$=`, `*=`, `~=`, `\|=`, `i` flag | [11. Attribute Selectors.md](./11.%20Attribute%20Selectors.md) |
 | 12 | Combining Selectors | Compound, nested, grouped & attribute combos | [12. Combining Selectors.md](./12.%20Combining%20Selectors.md) |
-| 13 | CSS Nesting Basics | Native nesting, `&`, pseudo-classes, media queries | [13. CSS Nesting Basics.md]([./13.%20CSS%20Nesting%20Basics.md](./13.%20CSS%20Nesting%20Basics) |
+| 13 | CSS Nesting Basics | Native nesting, `&`, pseudo-classes, media queries | [13. CSS Nesting Basics.md](./13.%20CSS%20Nesting%20Basics) |
 | 14 | CSS Selector Practice | 20 problems, solutions & playground project | [14. CSS Selector Practice.md](./14.%20CSS%20Selector%20Practice.md) |
 
 ---
