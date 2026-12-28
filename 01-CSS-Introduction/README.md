@@ -17,10 +17,10 @@
 </p>
 
 <p>
-  <a href="#-phase-overview">Overview</a> •
-  <a href="#-lesson-index">Lessons</a> •
-  <a href="#-learning-flow">Learning Flow</a> •
-  <a href="#-progress-checklist">Progress</a> •
+  <a href="#phase-overview">Overview</a> •
+  <a href="#lesson-index">Lessons</a> •
+  <a href="#learning-flow">Learning Flow</a> •
+  <a href="#progress-checklist">Progress</a> •
   <a href="../README.md">← Back to Main Repo</a>
 </p>
 
@@ -75,9 +75,6 @@ This phase introduces the core concepts of **CSS (Cascading Style Sheets)** from
                   │
                   ▼
 12–14  ──►  Organize Code & Learn Browser Rendering
-```
-
----
 
 ## ✅ Progress Checklist
 
