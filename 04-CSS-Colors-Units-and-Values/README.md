@@ -24,13 +24,13 @@
 | 06 | Absolute Units | [Open Note](./06.%20CSS%20Absolute%20Units.md) |
 | 07 | Relative Units | [Open Note](./07.%20CSS%20Relative%20Units.md) |
 | 08 | PX vs REM vs EM | [Open Note](./08.%20PX%20vs%20REM%20vs%20EM.md) |
-| 09 | VW and VH | [Open Note](./09-VW-and-VH.md) |
-| 10 | Dynamic Viewport Units | [Open Note](./10-Dynamic-Viewport-Units.md) |
-| 11 | Percentages in CSS | [Open Note](./11-Percentages-in-CSS.md) |
-| 12 | CSS Calc | [Open Note](./12-CSS-Calc.md) |
-| 13 | CSS Min and Max | [Open Note](./13-CSS-Min-Max.md) |
-| 14 | CSS Clamp | [Open Note](./14-CSS-Clamp.md) |
-| 15 | Units and Values Practice | [Open Note](./15-Units-and-Values-Practice.md) |
+| 09 | VW and VH | [Open Note](./09.%20VW%20and%20VH.md) |
+| 10 | Dynamic Viewport Units | [Open Note](./10.%20Dynamic%20Viewport%20Units.md) |
+| 11 | Percentages in CSS | [Open Note](./11.%20Percentages%20in%20CSS.md) |
+| 12 | CSS Calc | [Open Note](./12.%20CSS%20calc().md) |
+| 13 | CSS Min and Max | [Open Note](./13.%20CSS%20min()%20and%20max().md) |
+| 14 | CSS Clamp | [Open Note](./14.%20CSS%20clamp().md) |
+| 15 | Units and Values Practice | [Open Note](./15.%20CSS%20Units%20and%20Values%20Practice.md) |
 
 ---
 
