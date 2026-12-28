@@ -18,12 +18,12 @@
 | :-: | :--- | :---: |
 | 01 | CSS Color Names | [Open Note](./01-CSS-Color-Names.md) |
 | 02 | HEX Colors | [Open Note](./02-HEX-Colors.md) |
-| 03 | RGB and RGBA | [Open Note](./03-RGB-and-RGBA.md) |
-| 04 | HSL and HSLA | [Open Note](./04-HSL-and-HSLA.md) |
-| 05 | CSS Opacity | [Open Note](./05-CSS-Opacity.md) |
-| 06 | Absolute Units | [Open Note](./06-Absolute-Units.md) |
-| 07 | Relative Units | [Open Note](./07-Relative-Units.md) |
-| 08 | PX vs REM vs EM | [Open Note](./08-PX-vs-REM-vs-EM.md) |
+| 03 | RGB and RGBA | [Open Note](./03.%20RGB%20and%20RGBA.md) |
+| 04 | HSL and HSLA | [Open Note](./04.%20HSL%20and%20HSLA.md) |
+| 05 | CSS Opacity | [Open Note](./05.%20CSS%20Opacity.md) |
+| 06 | Absolute Units | [Open Note](./06.%20CSS%20Absolute%20Units.md) |
+| 07 | Relative Units | [Open Note](./07.%20CSS%20Relative%20Units.md) |
+| 08 | PX vs REM vs EM | [Open Note](./08.%20PX%20vs%20REM%20vs%20EM.md) |
 | 09 | VW and VH | [Open Note](./09-VW-and-VH.md) |
 | 10 | Dynamic Viewport Units | [Open Note](./10-Dynamic-Viewport-Units.md) |
 | 11 | Percentages in CSS | [Open Note](./11-Percentages-in-CSS.md) |
