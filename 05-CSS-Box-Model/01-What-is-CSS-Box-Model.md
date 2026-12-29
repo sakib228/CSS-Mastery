@@ -45,3 +45,75 @@ CSS Box Model হলো HTML element-এর চারপাশে জায়�
 │  │  └────────────────────────────────────────────────────┘  │  │
 │  └─────────────────────────────────────────────────────────┘  │
 └───────────────────────────────────────────────────────────────┘
+```
+
+## 4. Basic Example
+
+### HTML
+```html
+<div class="box">
+  CSS Box Model
+</div>
+```
+
+### CSS
+```css
+.box {
+  width: 200px;
+  padding: 20px;
+  border: 5px solid black;
+  margin: 30px;
+  background-color: lightblue;
+}
+```
+
+## 5. Expected Result
+
+- **Content width:** `200px`
+- **Padding:** `20px` on each side (`40px` horizontal total)
+- **Border:** `5px` on each side (`10px` horizontal total)
+- **Margin:** `30px` on each side (`60px` horizontal total)
+
+With default `box-sizing: content-box`, total element box width is:
+
+```text
+200 + 40 + 10 = 250px
+```
+
+Margin is outside the element's box, so total horizontal space occupied including margins is:
+
+```text
+250 + 60 = 310px
+```
+
+## 6. Real-Life Use Cases
+
+- Creating card layouts.
+- Spacing buttons.
+- Designing navigation menus.
+- Controlling form input dimensions.
+- Aligning sections on a webpage.
+
+## 7. Common Mistakes
+
+- Confusing `padding` with `margin`.
+- Forgetting that `border` adds to width in `content-box`.
+- Assuming `margin` is part of the visible element.
+- Ignoring `box-sizing` during layout calculations.
+
+## 8. Interview Questions
+
+**Q1. What is CSS Box Model?**  
+It is the layout model that describes an element's content, padding, border, and margin.
+
+**Q2. What are the four parts of the Box Model?**  
+Content, padding, border, and margin.
+
+**Q3. Which part creates space inside the border?**  
+Padding.
+
+## 9. Practice Problems
+
+1. Create a box with `200px` width, `20px` padding, and a `5px` border.
+2. Draw the Box Model diagram in your own words.
+3. Explain the difference between `padding` and `margin`.
