@@ -1,4 +1,16 @@
-# 🎨 Phase 06 — CSS Backgrounds, Borders and Effects
+<div align="center">
+
+# 🎨 CSS Backgrounds, Borders and Effects
+**CSS Mastery — Phase 07 | Beginner → Intermediate**
+
+<br/>
+
+<p>
+  <img src="https://img.shields.io/badge/CSS3-Typography%20%26%20Text-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS Backgrounds, Borders and Effects">
+  <img src="https://img.shields.io/badge/Level-Beginner%20to%20Intermediate-00A98F?style=for-the-badge" alt="Beginner to Intermediate">
+  <img src="https://img.shields.io/badge/Topics-20-6C63FF?style=for-the-badge" alt="20 Topics">
+</p>
+
 
 > **Summary:** Phase 06 covers solid and layered backgrounds, gradients, borders, shadows, opacity, and filter/backdrop effects—formatted in the CSS Mastery repository style with bilingual explanations, learning flow, and a ready-to-use `README.md` / tracker.
 
