@@ -10,6 +10,7 @@
   <img src="https://img.shields.io/badge/Level-Beginner%20to%20Intermediate-00A98F?style=for-the-badge" alt="Beginner to Intermediate">
   <img src="https://img.shields.io/badge/Topics-20-6C63FF?style=for-the-badge" alt="20 Topics">
 </p>
+</div>
 
 
 > **Summary:** Phase 06 covers solid and layered backgrounds, gradients, borders, shadows, opacity, and filter/backdrop effects—formatted in the CSS Mastery repository style with bilingual explanations, learning flow, and a ready-to-use `README.md` / tracker.
