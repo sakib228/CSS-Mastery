@@ -1,1 +1,107 @@
-# CSS Backgrounds Borders and Effects
+# 🎨 Phase 06 — CSS Backgrounds, Borders and Effects
+
+> **Summary:** Phase 06 covers solid and layered backgrounds, gradients, borders, shadows, opacity, and filter/backdrop effects—formatted in the CSS Mastery repository style with bilingual explanations, learning flow, and a ready-to-use `README.md` / tracker.
+
+**Level:** Beginner → Intermediate  
+Learn how to style web pages using CSS backgrounds, gradients, borders, shadows, and visual effects.
+
+## 📚 Table of Contents
+
+1. [Background Color](#1-background-color)
+2. [Background Image](#2-background-image)
+3. [Background Repeat](#3-background-repeat)
+4. [Background Position](#4-background-position)
+5. [Background Size](#5-background-size)
+6. [Background Attachment](#6-background-attachment)
+7. [Multiple Backgrounds](#7-multiple-backgrounds)
+8. [Background Gradient](#8-background-gradient)
+9. [Linear Gradient](#9-linear-gradient)
+10. [Radial Gradient](#10-radial-gradient)
+11. [Conic Gradient](#11-conic-gradient)
+12. [Border Style](#12-border-style)
+13. [Border Width and Color](#13-border-width-and-color)
+14. [Border Radius](#14-border-radius)
+15. [Border Image](#15-border-image)
+16. [Box Shadow](#16-box-shadow)
+17. [Opacity](#17-opacity)
+18. [Filter Effects](#18-filter-effects)
+19. [Backdrop Filter](#19-backdrop-filter)
+20. [Practice Problems](#20-practice-problems)
+
+---
+
+## 🎯 Learning Objectives
+
+After completing this phase, you should be able to:
+
+- Apply solid colors and background images.
+- Control background position, size, repeat, and attachment.
+- Create multiple backgrounds and gradients.
+- Customize borders and rounded corners.
+- Create shadows using `box-shadow`.
+- Control element transparency using `opacity`.
+- Apply visual filters and backdrop effects.
+- Build attractive UI sections using CSS.
+
+## 🧭 Learning Flow
+
+```text
+Background Fundamentals
+        ↓
+Background Images and Positioning
+        ↓
+Multiple Backgrounds
+        ↓
+CSS Gradients
+        ↓
+Borders and Rounded Corners
+        ↓
+Shadows and Opacity
+        ↓
+Filter and Backdrop Effects
+        ↓
+Practice Problems
+```
+
+## 🛠️ Practice Setup
+
+Create two files:
+
+```text
+background-practice/
+├── index.html
+└── style.css
+```
+
+Link your CSS file:
+
+```html
+<link rel="stylesheet" href="style.css">
+```
+
+## ✅ Progress Tracker
+
+- [ ] 01. Background Color
+- [ ] 02. Background Image
+- [ ] 03. Background Repeat
+- [ ] 04. Background Position
+- [ ] 05. Background Size
+- [ ] 06. Background Attachment
+- [ ] 07. Multiple Backgrounds
+- [ ] 08. Background Gradient
+- [ ] 09. Linear Gradient
+- [ ] 10. Radial Gradient
+- [ ] 11. Conic Gradient
+- [ ] 12. Border Style
+- [ ] 13. Border Width and Color
+- [ ] 14. Border Radius
+- [ ] 15. Border Image
+- [ ] 16. Box Shadow
+- [ ] 17. Opacity
+- [ ] 18. Filter Effects
+- [ ] 19. Backdrop Filter
+- [ ] 20. Practice Problems
+
+## 🚀 Final Goal
+
+Build visually attractive web components using CSS backgrounds, borders, gradients, and effects without depending on external UI libraries.
