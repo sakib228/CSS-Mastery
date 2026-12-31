@@ -6,7 +6,7 @@
 <br/>
 
 <p>
-  <img src="https://img.shields.io/badge/CSS3-Typography%20%26%20Text-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS Backgrounds, Borders and Effects">
+  <img src="https://img.shields.io/badge/CSS3-Backgrounds%20%26%20Borders-1572B6?Effects=for-the-badge&logo=css3&logoColor=white" alt="CSS Backgrounds, Borders and Effects">
   <img src="https://img.shields.io/badge/Level-Beginner%20to%20Intermediate-00A98F?style=for-the-badge" alt="Beginner to Intermediate">
   <img src="https://img.shields.io/badge/Topics-20-6C63FF?style=for-the-badge" alt="20 Topics">
 </p>
